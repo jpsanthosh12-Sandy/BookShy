@@ -1,0 +1,59 @@
+<style>
+.overlay
+{
+    background-color: red;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    opacity: 80%;
+    z-index: 1;
+    display: none;
+}
+
+.popup
+{
+    background-color: white;
+position: absolute;
+width: 40%;
+border-radius: 10px;
+top: 10%;
+left: 30%;
+    z-index: 3;
+    padding: 10px;
+     display: none;
+}
+
+</style>
+
+<button onclick="show()">show</button>
+
+<div class="overlay"></div>
+
+<div class="popup">
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis soluta aut dolores debitis quas! Porro placeat consequuntur unde, perspiciatis quisquam laborum perferendis ex culpa dignissimos incidunt dicta harum accusantium aspernatur quia pariatur! Culpa iusto modi, quae fugit magni nesciunt corporis doloribus minima nostrum, natus vel dolore illo voluptatibus ipsam at!</p>
+<button onclick="closepopup()">close</button>
+
+</div>
+
+
+<script>
+    var overlay1 =document.querySelector(".overlay")
+
+    var popup1 =document.querySelector(".popup")
+
+    function show()
+    {
+        overlay1.style.display="block"
+
+        popup1.style.display="block"
+    }
+
+    function closepopup()
+    {
+        overlay1.style.display="none"
+
+        popup1.style.display="none"
+    }
+</script>
